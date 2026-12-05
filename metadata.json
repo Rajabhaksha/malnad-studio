@@ -1,0 +1,6 @@
+{
+  "name": "Malnad Studio",
+  "description": "Rural architecture and craft collective building climate-resilient learning spaces across Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

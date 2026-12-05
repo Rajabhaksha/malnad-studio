@@ -1,0 +1,318 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Malnad Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="01bfa7df6622676d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B45309',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#FFDBCA',
+        'on-accent-container': '#532200',
+        'light-primary': '#022448',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A5F',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#401800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#622900',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FD',
+        'light-on-background': '#191C1F',
+        'light-surface': '#F8F9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3F7',
+        'light-surface-container': '#EDEEF2',
+        'light-surface-container-high': '#E7E8EC',
+        'light-surface-container-highest': '#E1E2E6',
+        'light-on-surface': '#191C1F',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2E3134',
+        'light-inverse-on-surface': '#EFF1F5',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#133155',
+        'dark-primary-container': '#1E3A5F',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DA',
+        'dark-on-secondary': '#273140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#FFB68E',
+        'dark-on-tertiary': '#532200',
+        'dark-tertiary-container': '#622900',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111416',
+        'dark-on-background': '#E1E2E6',
+        'dark-surface': '#111416',
+        'dark-surface-container-lowest': '#0C0E11',
+        'dark-surface-container-low': '#191C1F',
+        'dark-surface-container': '#1D2023',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E1E2E6',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E1E2E6',
+        'dark-inverse-on-surface': '#2E3134',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Source Sans 3"', 'sans-serif'],
+        'body': ['"Source Sans 3"', 'sans-serif'],
+        'label': ['"Source Sans 3"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&amp;family=Source+Sans+3:wght@400;600;700&amp;family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+    <!-- Top Utility Strip -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-4 text-center">
+      <p class="font-body text-body-sm" data-design-text-token="body-sm">
+        2026 Monsoon Fellowship applications open · Shivamogga &amp; Mysuru field studios
+      </p>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-light-surface border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="../home/Home.html" class="flex items-center gap-2.5 shrink-0">
+          <span class="w-9 h-9 rounded-DEFAULT bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">foundation</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface">Malnad Studio</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Home</a>
+          <a href="../about/About.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-accent pb-1">About</a>
+          <a href="../programs/Programs.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Programs</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Contact</a>
+        </nav>
+
+        <div class="hidden md:flex items-center">
+          <a href="../contact/Contact.html" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Partner with us</span>
+          </a>
+        </div>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface px-4 py-4">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-3">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5">Home</a>
+          <a href="../about/About.html" aria-current="page" class="font-label text-label-lg text-light-primary py-1.5">About</a>
+          <a href="../programs/Programs.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5">Programs</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5">Contact</a>
+          <a href="../contact/Contact.html" class="mt-2 inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Partner with us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Header -->
+      <section class="py-12 md:py-16 px-4 md:px-6 border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto flex flex-col gap-4">
+          <span class="font-label text-label-md text-accent" data-design-text-token="label-md">Our Practice</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface max-w-3xl text-balance" data-design-text-token="display-lg">
+            Building civic spaces that belong to their landscape
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+            Malnad Studio is a non-profit architecture and craft collective uniting rural artisans, structural engineers, and community educators across Karnataka.
+          </p>
+        </div>
+      </section>
+
+      <!-- Mission & Vision -->
+      <section class="py-12 md:py-16 px-4 md:px-6 bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-6 md:p-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-4">
+            <div class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">flag</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Our mission</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              To design and construct durable, passively cooled schools, libraries, and community workshops using locally quarried stone, reclaimed timber, and village-led labour—keeping skills and capital rooted in rural districts.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-6 md:p-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-4">
+            <div class="w-11 h-11 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">visibility</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Our vision</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              A rural Karnataka where every village has a dignified, climate-resilient gathering space, and where traditional building artisans are recognized as essential stewards of sustainable architecture.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- How It Started Story Block -->
+      <section class="py-12 md:py-16 px-4 md:px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-6">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDemET7hY9jMat5zt8g8ZXnaYfNq75bRzY3LYkppv3eTCK4-0pfRpJRtrbdAYSFbkCzxRTI14u5tinUVKlfzUC-OzdqIZ8nbiz4Eqdq0q8rVa8lSk_45TvzMz0d7dfd0o4Tgu54nXDeZpYuAVdib8BXrUKYbuY0hPOrCKb-ZgT4xJR7T3HJR0q6jYCcH_GpAZcuYdWRClNLTCd8D8jLV_TRGPjz_w4UB9Cx9zXXVebZEOPLkF8" alt="Local carpenters and masons shaping timber beams in an open-air village workshop" class="w-full h-72 md:h-96 object-cover rounded-lg border border-light-outline-variant shadow-sm" data-stitch-original-src="565da1cd8b102cdd===../../images/about_craft.jpg">
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              How it started
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              In 2019, heavy monsoon rains damaged the roof of a small reading room in Thirthahalli. Rather than patching it with corrugated metal, three young architects teamed up with retired carpenter Narasimha Murthy and six village apprentices to rebuild the roof with bamboo trusses and Mangalore tiles.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Word traveled across neighbouring panchayats. What began as a single rainy-season repair grew into Malnad Studio—now a full-time practice running four community programs across Shivamogga, Chikmagalur, Uttara Kannada, and Mysuru.
+            </p>
+
+            <div class="grid grid-cols-3 gap-4 pt-4 border-t border-light-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">2019</span>
+                <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">First reading room in Thirthahalli</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">2022</span>
+                <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Artisan Guild apprenticeship launched</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-accent tabular-nums" data-design-text-token="label-sm">2025</span>
+                <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">14th rural campus completed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="mt-auto bg-light-surface-container-low border-t border-light-outline-variant py-10 px-4 md:px-6">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-7 h-7 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">foundation</span>
+            </span>
+            <span class="font-headline text-title-md text-light-on-surface">Malnad Studio</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            © 2026 Malnad Studio. Built in Karnataka.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-6">
+          <a href="../home/Home.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Home</a>
+          <a href="../about/About.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">About</a>
+          <a href="../programs/Programs.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Programs</a>
+          <a href="../contact/Contact.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../contact/Contact.html" aria-label="Website and updates" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+          </a>
+          <a href="../contact/Contact.html" aria-label="Photo journal" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+          </a>
+          <a href="../contact/Contact.html" aria-label="Email Malnad Studio" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
